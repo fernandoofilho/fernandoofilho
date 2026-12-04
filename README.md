@@ -32,7 +32,7 @@ No LinkedIn você encontra cursos, projetos e os artigos que escrevi durante a f
 
 - 🔭 Agora: Node.js, Azure e sistemas de escala no Aura
 - 🌱 Sempre: arquitetura, qualidade de código e produtos com dados
-- 🤝 Voluntário no [Mais Acesso](https://www.linkedin.com/company/mais-acesso)
+- 🖥️ Lead [Mais Acesso](https://www.linkedin.com/company/mais-acesso)
 - 🌍 Português nativo · Inglês fluente
 - 📍 São Paulo, Brasil
 
